@@ -1,0 +1,33 @@
+name: LiemLevel
+version: '1.0.0'
+main: vn.liem.liemlevel.LiemLevelPlugin
+api-version: '1.20'
+author: Liem
+description: He thong cap do + diem thuoc tinh, bonus modifier qua EcoSkills
+softdepend:
+  - EcoSkills
+  - eco
+  - libreforge
+  - PlaceholderAPI
+
+commands:
+  liemlevel:
+    description: Mo menu nang chi so
+    aliases: [ll, capdo]
+    usage: /ll
+  lladmin:
+    description: Quan tri LiemLevel
+    permission: liemlevel.admin
+    usage: |
+      /lladmin setlevel <player> <level>
+      /lladmin reset <player>
+      /lladmin givepoints <player> <amount>
+      /lladmin reload
+
+permissions:
+  liemlevel.use:
+    description: Cho phep mo GUI /ll
+    default: true
+  liemlevel.admin:
+    description: Toan quyen quan tri LiemLevel
+    default: op
