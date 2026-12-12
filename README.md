@@ -9,6 +9,21 @@ Hệ thống **Cấp độ + Điểm thuộc tính** dùng thanh XP vanilla, c�
 
 ---
 
+## Y?u c?u
+
+- Paper/Purpur 1.20.4 - 1.21.x
+- Java 21
+- EcoSkills 3.67.x
+- eco 6.77.x
+- PlaceholderAPI (tuy chon)
+
+## C?i ??t
+
+1. T?i `LiemLevel-1.0.0.jar` t? m?c **Releases** (ho?c build ? d??i).
+2. B? v?o th? m?c `plugins/`.
+3. Kh?i ??ng l?i server.
+4. Ch?nh `plugins/LiemLevel/config.yml` n?u c?n r?i `/reload confirm`.
+
 ## 1. Build
 
 ### Cách A — Maven (khuyến nghị)
